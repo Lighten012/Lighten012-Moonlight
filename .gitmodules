@@ -1,0 +1,12 @@
+[submodule "windows/app/SDL_GameControllerDB"]
+	path = windows/app/SDL_GameControllerDB
+	url = https://github.com/gabomdq/SDL_GameControllerDB.git
+[submodule "windows/moonlight-common-c/moonlight-common-c"]
+	path = windows/moonlight-common-c/moonlight-common-c
+	url = https://github.com/moonlight-stream/moonlight-common-c.git
+[submodule "windows/qmdnsengine/qmdnsengine"]
+	path = windows/qmdnsengine/qmdnsengine
+	url = https://github.com/cgutman/qmdnsengine.git
+[submodule "android/app/src/main/jni/moonlight-core/moonlight-common-c"]
+	path = android/app/src/main/jni/moonlight-core/moonlight-common-c
+	url = https://github.com/moonlight-stream/moonlight-common-c.git
